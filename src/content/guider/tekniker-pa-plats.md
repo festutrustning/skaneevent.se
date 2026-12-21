@@ -122,7 +122,7 @@ Vi erbjuder detta som alternativ – men var ärliga med er kompetens. Ett enkla
 
 ## Tekniker vid olika eventtyper
 
-**Konferens** – Ljudtekniker + bildtekniker. Se [teknik till konferens](/guider/teknik-till-konferens/).
+**Konferens** – Ljudtekniker + bildtekniker. Se [teknik till konferens](/guider/teknik-till-konferens/) och [caset från Malmö Live](/case/konferens-malmo-live/).
 
 **Gala** – Ljudtekniker + ljusoperatör. Se [teknik till gala](/guider/teknik-till-gala/).
 
