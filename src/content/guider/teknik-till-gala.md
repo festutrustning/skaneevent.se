@@ -155,4 +155,4 @@ Planerar ni gala i Skåne? [Begär offert](/offert/?sk_ref=%2Fguider%2Fteknik-ti
 
 Vi hjälper företag med [företagsevent](/foretagsevent/) i hela regionen och erbjuder komplett [eventteknik](/eventteknik/). Utrustning och genomförande via [Festutrustning](https://festutrustning.se/foretag).
 
-Se även vårt [case om ljud, ljus och DJ till firmafest i Lund](/case/ljud-ljus-foretagsfest/) för ett praktiskt exempel.
+Se även vårt [case om awards på Boozt HQ i Malmö](/case/awards-boozt-malmo/) och [caset om firmafesten i Lund](/case/ljud-ljus-foretagsfest/) för praktiska exempel.

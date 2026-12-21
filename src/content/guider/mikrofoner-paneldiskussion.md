@@ -154,4 +154,4 @@ Be er teknikpartner besöka lokalen i förväg om panelen är central i programm
 
 [Begär offert](/offert/?sk_ref=%2Fguider%2Fmikrofoner-paneldiskussion%2F&cta_context=content_body_cta) och beskriv panelupplägget – antal deltagare, bordlayout, lokal och gästantal. Vi dimensionerar mikrofoner och ljud utifrån era förutsättninger.
 
-Vi erbjuder komplett [eventteknik](/eventteknik/) till konferenser och [företagsevent](/foretagsevent/) i hela Skåne. Utrustningen levereras via [Festutrustning](https://festutrustning.se/ljud-ljus-skane) – med rätt mikrofoner och mixers för paneler i alla storlekar.
+Vi erbjuder komplett [eventteknik](/eventteknik/) till konferenser och [företagsevent](/foretagsevent/) i hela Skåne. Utrustningen levereras via [Festutrustning](https://festutrustning.se/ljud-ljus-skane) – med rätt mikrofoner och mixers för paneler i alla storlekar. Ett exempel där panelen och ett liveuppträdande delade samma rum finns i [caset från Almi i Malmö](/case/tingsek-almi-malmo/).
