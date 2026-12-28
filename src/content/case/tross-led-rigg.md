@@ -1,10 +1,10 @@
 ---
 title: Scen och LED-skärm till storbildsvisning av fotbolls-VM i Helsingborg
-description: Scen, LED-skärm, ljud och sändning när Sveriges VM-match visades för cirka 4000 personer i Helsingborg, juni 2026.
+description: Scen, LED-skärm, ljud och sändning när Sveriges VM-match visades för uppskattningsvis 10 000 personer i Helsingborg, juni 2026.
 pubDate: 2026-06-12
 location: Helsingborg
 eventType: Storbildsvisning
-guests: ca 4000 personer
+guests: uppskattningsvis 10 000 personer
 kit: Scen, LED-skärm, sändning, ljud, mikrofoner och truss för skyltning
 crew: Ljudtekniker och AV-tekniker
 image: /images/vm-storbild-helsingborg-riggning.webp
@@ -13,7 +13,7 @@ imageAlt: Scen med tak och truss riggas på gräsytan inför storbildsvisningen 
 
 ## Uppdraget
 
-I juni 2026 visades Sveriges match i fotbolls-VM på storbild i Helsingborg. Det var en offentlig visning, och ungefär 4000 personer kom för att se matchen.
+I juni 2026 visades Sveriges match i fotbolls-VM på storbild i Helsingborg. Det var en offentlig visning, och uppskattningsvis 10 000 personer kom för att se matchen.
 
 ## Det vi levererade
 
